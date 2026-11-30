@@ -80,15 +80,17 @@ Burp Suite · Nmap · Wireshark · Subfinder · Kali Linux
 
 ### 🛡️ [FinGuard AI](https://github.com/ranimedogaz1234-dot/finguard-ai) — Financial Security & Risk Analysis
 
-**Technologies:** C# · ASP.NET Core 10 · EF Core · React · TypeScript · xUnit · Playwright · GitHub Actions
+**Technologies:** C# · ASP.NET Core 10 · EF Core · SQLite · React · TypeScript · xUnit · Vitest · Playwright · GitHub Actions
 
-A financial security engineering project focused on risk analysis and fraud-detection logic.
+A full-stack financial-controls platform for accounts payable, focused on invoice verification, supplier risk analysis and fraud detection.
 
-- Implemented financial risk-analysis and detection rules.
-- Developed and tested core business logic using C# and .NET.
-- Added automated unit testing with xUnit.
-- Integrated GitHub Actions for continuous integration.
-- Exploring future extensions involving ASP.NET Core, React, SQL Server, and AI-assisted analysis.
+- Implemented 12 invoice-verification rules and 9 fraud-detection rules, each with a plain-language explanation.
+- Built an explainable 0–100 supplier risk score and an alert investigation workflow.
+- Developed an ASP.NET Core 10 Web API with EF Core, cookie authentication, CSRF protection, role-based access and an audit log.
+- Built a React and TypeScript frontend with dashboards, filters and light/dark themes.
+- Added an AI assistant, called from the backend only, that answers from the platform's own data.
+- Tested with xUnit, Vitest and Playwright, with GitHub Actions running the tests and dependency audits.
+- Exploring next: multi-factor authentication, OCR for scanned invoices and a PostgreSQL deployment profile.
 
 **Focus:** Financial Technology · Software Engineering · Security · AI
 
