@@ -8,8 +8,6 @@ Passionate about building modern, secure, and user-friendly applications, explor
 
 ### 🌐 Live Portfolio — Vercel: [Visit My Website](https://ranim-portfolio-delta.vercel.app)
 
-
-
 ---
 
 ## 👩‍💻 About Me
@@ -138,8 +136,6 @@ A full-stack travel application with a modern interface for exploring destinatio
 - Applied backend validation and security practices.
 
 **Focus:** Full-Stack Development · REST APIs · Travel Technology
-
-
 
 ---
 
