@@ -141,25 +141,25 @@ A full-stack travel application with a modern interface for exploring destinatio
 
 ## 📂 Additional Projects
 
-### 🚗 Car Rent — Vehicle Rental Platform
+### 🚗 [Car Rent](https://github.com/ranimedogaz1234-dot/Sayara) — Vehicle Rental Platform
 
 **Technologies:** PHP · Symfony · Database Integration
 
 A vehicle rental management application featuring vehicle listings, rental workflows, and responsive interfaces.
 
-### 🏥 Medicare Hospital Management
+### 🏥 [Medicare Hospital Management](https://github.com/ranimedogaz1234-dot/medicare-hospital-manager)
 
 **Technologies:** Java · JavaFX · Database Integration
 
 A desktop application for hospital administration, patient management, doctor accounts, and medical records.
 
-### 🛒 Tech Store — E-Commerce Application
+### 🛒 [Tech Store](https://github.com/ranimedogaz1234-dot/tech-store) — E-Commerce Application
 
 **Technologies:** PHP · MySQL · JavaScript · HTML · CSS
 
 An online shopping platform featuring product management, shopping carts, customer orders, and administrative functionality.
 
-### 📊 Sephora Business Insight
+### 📊 [Sephora Business Insight](https://github.com/ranimedogaz1234-dot/sephora-business-insight1)
 
 **Technologies:** Next.js · React · Python · FastAPI · Pandas
 
