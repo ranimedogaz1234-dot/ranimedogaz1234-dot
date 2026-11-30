@@ -147,7 +147,7 @@ A full-stack travel application with a modern interface for exploring destinatio
 
 A vehicle rental management application featuring vehicle listings, rental workflows, and responsive interfaces.
 
-### 🏥 [Medicare Hospital Management](https://github.com/ranimedogaz1234-dot/medicare-hospital-manager)
+### 🏥 [MediCare Hospital Manager](https://github.com/ranimedogaz1234-dot/medicare-hospital-manager)
 
 **Technologies:** Java · JavaFX · Database Integration
 
