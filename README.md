@@ -78,7 +78,7 @@ Burp Suite · Nmap · Wireshark · Subfinder · Kali Linux
 
 ## 🚀 Featured Projects
 
-### 🛡️ FinGuard AI — Financial Security & Risk Analysis
+### 🛡️ [FinGuard AI](https://github.com/ranimedogaz1234-dot/finguard-ai) — Financial Security & Risk Analysis
 
 **Technologies:** C# · ASP.NET Core 10 · EF Core · React · TypeScript · xUnit · Playwright · GitHub Actions
 
@@ -92,7 +92,7 @@ A financial security engineering project focused on risk analysis and fraud-dete
 
 **Focus:** Financial Technology · Software Engineering · Security · AI
 
-### 🐾 PetParadise — Pet E-Commerce Platform
+### 🐾 [PetParadise](https://github.com/ranimedogaz1234-dot/pet-paradise) — Pet E-Commerce Platform
 
 **Technologies:** Next.js · React · TypeScript · CSS · GitHub Actions
 
@@ -107,7 +107,7 @@ A responsive e-commerce platform dedicated to pet products and services.
 
 **Focus:** E-Commerce · Full-Stack Development · User Experience
 
-### 🧠 MindMirror — Personality Assessment Platform
+### 🧠 [MindMirror](https://github.com/ranimedogaz1234-dot/MindMirror) — Personality Assessment Platform
 
 **Technologies:** React · Vite · TypeScript · Tailwind CSS · Firebase Authentication · Cloud Firestore
 
@@ -122,7 +122,7 @@ An interactive personality assessment application designed to provide personaliz
 
 **Focus:** Interactive Applications · Authentication · User Experience
 
-### ✈️ Travel TR — Travel Booking & Management
+### ✈️ [Travel TR](https://github.com/ranimedogaz1234-dot/Travel-Tr) — Travel Booking & Management
 
 **Technologies:** Angular · TypeScript · Node.js · Express.js · SQLite · SCSS
 
