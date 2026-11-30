@@ -111,7 +111,7 @@ A responsive e-commerce platform dedicated to pet products and services.
 
 ### 🧠 MindMirror — Personality Assessment Platform
 
-**Technologies:** Next.js · React · TypeScript · Firebase Authentication · Cloud Firestore
+**Technologies:** React · Vite · TypeScript · Tailwind CSS · Firebase Authentication · Cloud Firestore
 
 An interactive personality assessment application designed to provide personalized insights.
 
