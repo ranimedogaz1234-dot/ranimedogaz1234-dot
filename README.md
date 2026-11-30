@@ -82,7 +82,7 @@ Burp Suite · Nmap · Wireshark · Subfinder · Kali Linux
 
 ### 🛡️ FinGuard AI — Financial Security & Risk Analysis
 
-**Technologies:** C# · .NET 8 · xUnit · GitHub Actions
+**Technologies:** C# · ASP.NET Core 10 · EF Core · React · TypeScript · xUnit · Playwright · GitHub Actions
 
 A financial security engineering project focused on risk analysis and fraud-detection logic.
 
