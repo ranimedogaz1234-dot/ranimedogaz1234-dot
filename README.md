@@ -159,7 +159,7 @@ A desktop application for hospital administration, patient management, doctor ac
 
 **Technologies:** PHP · MySQL · JavaScript · HTML · CSS
 
-An online shopping platform featuring product management, shopping carts, customer orders, and administrative functionality.
+An online shopping platform featuring product management, shopping carts, Cash on Delivery checkout with server-calculated totals, customer orders, and administrative functionality.
 
 ### 📊 [Sephora Business Insight](https://github.com/ranimedogaz1234-dot/sephora-business-insight1)
 
