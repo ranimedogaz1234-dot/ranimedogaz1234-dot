@@ -64,7 +64,7 @@ Python · Pandas · Machine Learning · Data Analysis · Business Intelligence �
 
 ### 🧰 Development Tools & Testing
 
-Git · GitHub · GitHub Actions · Postman · Docker · VS Code · IntelliJ IDEA · Android Studio · xUnit · Vitest
+Git · GitHub · GitHub Actions · Postman · Docker · VS Code · IntelliJ IDEA · Android Studio · xUnit · JUnit 5 · Vitest · Playwright
 
 ### 🌐 Networking & Operating Systems
 
