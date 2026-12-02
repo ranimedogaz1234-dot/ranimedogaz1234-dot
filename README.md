@@ -143,11 +143,11 @@ A full-stack travel application with a modern interface for exploring destinatio
 
 ## 📂 Additional Projects
 
-### 🚗 [Car Rent](https://github.com/ranimedogaz1234-dot/Sayara) — Vehicle Rental Platform
+### 🚗 [Sayara](https://github.com/ranimedogaz1234-dot/Sayara) — Luxury Car Rental Platform
 
 **Technologies:** PHP · Symfony · Doctrine ORM · SQLite · Twig · Bootstrap
 
-A vehicle rental management application featuring vehicle listings, rental workflows, and responsive interfaces.
+A luxury car rental application with a searchable fleet, date-based reservations, a demonstration checkout and an admin dashboard.
 
 ### 🏥 [MediCare Hospital Manager](https://github.com/ranimedogaz1234-dot/medicare-hospital-manager)
 
