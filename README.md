@@ -94,11 +94,11 @@ A full-stack financial-controls platform for accounts payable, focused on invoic
 
 **Focus:** Financial Technology · Software Engineering · Security · AI
 
-### 🐾 [PetParadise](https://github.com/ranimedogaz1234-dot/pet-paradise) — Pet E-Commerce Platform
+### 🐾 [Pet Paradise](https://github.com/ranimedogaz1234-dot/pet-paradise) — Pet E-Commerce Platform
 
 **Technologies:** Next.js · React · TypeScript · CSS · GitHub Actions
 
-A responsive e-commerce platform dedicated to pet products and services.
+A responsive, bilingual (French / English) storefront for pet products and services, with prices in Tunisian dinars.
 
 - Built modern product and category interfaces.
 - Implemented shopping-cart functionality with persistent storage.
@@ -116,7 +116,7 @@ A responsive e-commerce platform dedicated to pet products and services.
 An interactive personality assessment application designed to provide personalized insights.
 
 - Developed an interactive personality assessment experience.
-- Implemented Google Sign-In using Firebase Authentication.
+- Implemented Google Sign-In and email/password accounts (with email verification and password reset) using Firebase Authentication.
 - Integrated Firestore for user profiles and results.
 - Added support for English, French, and Arabic, including right-to-left layouts.
 - Created personalized personality profiles, preference percentages, and detailed explanations.
@@ -143,11 +143,11 @@ A full-stack travel application with a modern interface for exploring destinatio
 
 ## 📂 Additional Projects
 
-### 🚗 [Car Rent](https://github.com/ranimedogaz1234-dot/Sayara) — Vehicle Rental Platform
+### 🚗 [Sayara](https://github.com/ranimedogaz1234-dot/Sayara) — Luxury Car Rental Platform
 
 **Technologies:** PHP · Symfony · Doctrine ORM · SQLite · Twig · Bootstrap
 
-A vehicle rental management application featuring vehicle listings, rental workflows, and responsive interfaces.
+A luxury car rental application with a searchable fleet, date-based reservations, a demonstration checkout and an admin dashboard.
 
 ### 🏥 [MediCare Hospital Manager](https://github.com/ranimedogaz1234-dot/medicare-hospital-manager)
 
@@ -159,13 +159,13 @@ A desktop application for hospital administration, patient management, doctor ac
 
 **Technologies:** PHP · MySQL · JavaScript · HTML · CSS
 
-An online shopping platform featuring product management, shopping carts, customer orders, and administrative functionality.
+An online shopping platform featuring product management, shopping carts, Cash on Delivery checkout with server-calculated totals, customer orders, and administrative functionality.
 
 ### 📊 [Sephora Business Insight](https://github.com/ranimedogaz1234-dot/sephora-business-insight1)
 
-**Technologies:** Next.js · React · TypeScript · Tailwind CSS · Python · FastAPI · Pandas
+**Technologies:** Next.js · React · TypeScript · Tailwind CSS · Recharts · Python · FastAPI · Pandas
 
-Business intelligence and customer review analytics platform.
+A business intelligence platform for the Sephora catalogue and its Skincare customer reviews, with executive KPIs, product, brand and review analytics, and AI sentiment analysis.
 
 ---
 
