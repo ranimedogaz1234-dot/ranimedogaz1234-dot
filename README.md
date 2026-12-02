@@ -94,11 +94,11 @@ A full-stack financial-controls platform for accounts payable, focused on invoic
 
 **Focus:** Financial Technology · Software Engineering · Security · AI
 
-### 🐾 [PetParadise](https://github.com/ranimedogaz1234-dot/pet-paradise) — Pet E-Commerce Platform
+### 🐾 [Pet Paradise](https://github.com/ranimedogaz1234-dot/pet-paradise) — Pet E-Commerce Platform
 
 **Technologies:** Next.js · React · TypeScript · CSS · GitHub Actions
 
-A responsive e-commerce platform dedicated to pet products and services.
+A responsive, bilingual (French / English) storefront for pet products and services, with prices in Tunisian dinars.
 
 - Built modern product and category interfaces.
 - Implemented shopping-cart functionality with persistent storage.
