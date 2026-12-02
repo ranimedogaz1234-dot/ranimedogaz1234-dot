@@ -38,11 +38,11 @@ Java · Python · JavaScript · TypeScript · PHP · C · Kotlin · C#
 
 ### 🌐 Frontend Development
 
-React.js · Next.js · Angular · HTML5 · CSS3 · Tailwind CSS · Bootstrap · SCSS
+React · Next.js · Angular · HTML5 · CSS3 · Tailwind CSS · Bootstrap · SCSS
 
 ### ⚙️ Backend Development
 
-Node.js · Express.js · Spring Boot · Symfony · PHP · REST APIs
+Node.js · Express · Spring Boot · Symfony · PHP · REST APIs
 
 **Currently expanding:** ASP.NET Core · .NET Backend Development
 
@@ -64,7 +64,7 @@ Python · Pandas · Machine Learning · Data Analysis · Business Intelligence �
 
 ### 🧰 Development Tools & Testing
 
-Git · GitHub · GitHub Actions · Postman · Docker · VS Code · IntelliJ IDEA · Android Studio · xUnit · Vitest
+Git · GitHub · GitHub Actions · Postman · Docker · VS Code · IntelliJ IDEA · Android Studio · xUnit · JUnit 5 · Vitest · Playwright
 
 ### 🌐 Networking & Operating Systems
 
@@ -126,7 +126,7 @@ An interactive personality assessment application designed to provide personaliz
 
 ### ✈️ [Travel TR](https://github.com/ranimedogaz1234-dot/Travel-Tr) — Travel Booking & Management
 
-**Technologies:** Angular · TypeScript · Node.js · Express.js · SQLite · SCSS
+**Technologies:** Angular · TypeScript · Node.js · Express · SQLite · SCSS
 
 A full-stack travel application with a modern interface for exploring destinations and managing reservations.
 
