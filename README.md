@@ -163,9 +163,9 @@ An online shopping platform featuring product management, shopping carts, Cash o
 
 ### 📊 [Sephora Business Insight](https://github.com/ranimedogaz1234-dot/sephora-business-insight1)
 
-**Technologies:** Next.js · React · TypeScript · Tailwind CSS · Python · FastAPI · Pandas
+**Technologies:** Next.js · React · TypeScript · Tailwind CSS · Recharts · Python · FastAPI · Pandas
 
-Business intelligence and customer review analytics platform.
+A business intelligence platform for the Sephora catalogue and its Skincare customer reviews, with executive KPIs, product, brand and review analytics, and AI sentiment analysis.
 
 ---
 
