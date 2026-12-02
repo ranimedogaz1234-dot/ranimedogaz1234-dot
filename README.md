@@ -116,7 +116,7 @@ A responsive, bilingual (French / English) storefront for pet products and servi
 An interactive personality assessment application designed to provide personalized insights.
 
 - Developed an interactive personality assessment experience.
-- Implemented Google Sign-In using Firebase Authentication.
+- Implemented Google Sign-In and email/password accounts (with email verification and password reset) using Firebase Authentication.
 - Integrated Firestore for user profiles and results.
 - Added support for English, French, and Arabic, including right-to-left layouts.
 - Created personalized personality profiles, preference percentages, and detailed explanations.
